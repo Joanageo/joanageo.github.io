@@ -1,4 +1,4 @@
-# JGCN Spatial · Joana Nascimento
+# JGCN Portfólio · Joana Nascimento
 
 [Visite o portfólio](https://joanageo.github.io/) · [Abra a versão em PDF](https://joanageo.github.io/Joana-Nascimento-Portfolio.pdf)
 
