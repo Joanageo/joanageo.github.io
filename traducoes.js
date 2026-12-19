@@ -355,6 +355,30 @@ window.jgcnTextos = {
     "2025, 35.019 hectares": [
       "2025, 35,019 hectares",
       "2025, 35.019 hectares"
+    ],
+    "Monitor do Carvão Mineral": [
+      "Monitor do Carvão Mineral",
+      "Monitor do Carvão Mineral"
+    ],
+    "Desenvolvi o WebGIS do Instituto Internacional ARAYARA para que qualquer pessoa possa consultar processos de mineração de carvão e localizar comunidades tradicionais e áreas protegidas próximas.": [
+      "I developed this WebGIS for Instituto Internacional ARAYARA so anyone can look up coal mining applications and permits and locate nearby traditional communities and protected areas.",
+      "Desarrollé el WebGIS del Instituto Internacional ARAYARA para que cualquier persona pueda consultar expedientes de minería de carbón y localizar comunidades tradicionales y áreas protegidas cercanas."
+    ],
+    "Explorar o monitor ↗": [
+      "Explore the monitor ↗",
+      "Explorar el monitor ↗"
+    ],
+    "Apresentação em congresso · Fortaleza": [
+      "Conference presentation · Fortaleza",
+      "Presentación en congreso · Fortaleza"
+    ],
+    "Apresentei a atualização do Monitor no 2º Congresso Internacional Transição Justa, na Universidade Federal do Ceará. Mostrei como o mapa ajuda a identificar quais comunidades convivem com os impactos da cadeia do carvão.": [
+      "I presented the updated platform at the 2nd International Just Transition Congress at the Federal University of Ceará. I showed how the map helps identify communities affected by the coal supply chain.",
+      "Presenté la actualización del Monitor en el 2.º Congreso Internacional de Transición Justa en la Universidad Federal de Ceará. Mostré cómo el mapa ayuda a identificar a las comunidades que conviven con los impactos de la cadena del carbón."
+    ],
+    "Extra Classe · 27/11/2026": [
+      "Extra Classe · 27 Nov 2026",
+      "Extra Classe · 27 nov 2026"
     ]
   },
   "fragments": []
