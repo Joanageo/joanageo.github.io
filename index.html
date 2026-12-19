@@ -104,16 +104,35 @@ p{margin:8px 0}.links{gap:12px}.btn{padding:6px 11px;font-size:10pt}
 footer{font-size:10pt}footer strong{font-size:16pt}
 }
 </style>
+<style>
+.destaque{background:#123c41;align-items:center;margin:0 0 34px;padding-bottom:clamp(26px,4vw,58px)}
+.destaque>div{padding-bottom:0}.destaque figure{text-align:center;margin:0 auto;min-width:0}
+.destaque img{height:300px;object-fit:contain}.destaque figcaption{color:#fff;margin-top:10px;font-size:15px}
+.faixas{display:flex;gap:3px;margin:10px 0}.faixas span{flex:1;border-top:8px solid var(--tom);font-size:clamp(10px,1vw,13px);padding-top:4px}
+.destaque .links{gap:15px;font-size:16px}.destaque h2{font-size:clamp(30px,4.1vw,54px)}
+@media print{.destaque{break-inside:avoid}.destaque img{height:200px}header:after{content:'JGCN · JOANA NASCIMENTO'}}
+</style><style>
+header,header nav{flex-wrap:wrap}
+.jg-langs{display:inline-flex;flex:none;gap:2px;padding:3px;background:#fffaf1;border:1px solid #ab9982;border-radius:25px;align-self:center}
+.jg-langs button{font:700 12px/1 sans-serif;letter-spacing:.04em;cursor:pointer;border:none;padding:10px 9px;background:transparent;color:#293f40;border-radius:20px;width:auto;margin:0}
+.jg-langs button:hover{background:#efdfca}
+.jg-langs button[aria-pressed=true]{background:#283f40;color:white}
+.jg-langs button:focus-visible{outline:3px solid #dc792c}
+.destaque figure{background:transparent;border-radius:0;width:100%}
+@media print{.jg-langs{display:none}}
+</style>
+<script defer src="traducoes.js"></script>
+<script defer src="idiomas.js"></script>
 </head>
 <body id="inicio">
-<header><a href="#inicio" class="brand"><b>JGCN</b> <em>Portfólio</em></a><nav aria-label="Principal"><a href="#projeto">Projetos</a><a href="#publicacoes">Publicações</a><a href="#sobre">Formação</a><a href="#contato">Contato</a></nav></header>
+<header><a href="#inicio" class="brand"><b>JGCN</b> <em>Portfólio</em></a><nav aria-label="Principal"><a href="#projeto">Projetos</a><a href="#publicacoes">Publicações</a><a href="#sobre">Formação</a><a href="#contato">Contato</a></nav><div class="jg-langs" role="group" aria-label="Idioma"><button type="button" lang="pt" data-lang="pt" aria-label="Português">PT</button><button type="button" lang="en" data-lang="en" aria-label="English">EN</button><button type="button" lang="es" data-lang="es" aria-label="Español">ES</button></div></header>
 <main>
 <section class="hero">
 <div><div class="kicker">Recife · Pernambuco · Brasil</div>
 <h1>Joana<br><em>Nascimento</em></h1>
 <strong>Geógrafa e desenvolvedora geoespacial</strong>
 <p>Uso dados de satélite, análise espacial e programação para estudar mudanças no território, do desmatamento na Amazônia à exposição a inundações em Pernambuco.</p>
-<div class="links"><a class="btn" href="#projeto">Conhecer o JGCN Amazônia ↓</a><a class="baixar" href="Joana-Nascimento-Portfolio.pdf" download>Portfólio em PDF ↓</a></div></div>
+<div class="links"><a class="btn" href="#projeto">Conhecer o JGCN Territórios ↓</a><a class="baixar" href="Joana-Nascimento-Portfolio.pdf" download>Portfólio em PDF (PT) ↓</a></div></div>
 <figure>
 <svg viewBox="0 0 500 460" role="img" aria-label="Ilustração cartográfica abstrata com curvas de nível, um rio sinuoso e um marcador laranja">
 <defs><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M0 50V0H50" fill="none" stroke="#1a6256" opacity=".24"/></pattern></defs>
@@ -125,8 +144,14 @@ footer{font-size:10pt}footer strong{font-size:16pt}
 </svg>
 </figure>
 </section>
-<section id="projeto" class="project">
-<div><div class="kicker">01 / Atlas interativo · Juruena</div>
+<section id="projeto" class="project destaque">
+<div><div class="kicker">01 / Destaque · Atlas do Brasil</div><h2>JGCN Territórios</h2><p>Criei um atlas para explorar a distribuição de povos indígenas e comunidades quilombolas no Brasil. As fichas de 668 terras indígenas permitem comparar os focos de calor de 2025 dentro dos limites de cada terra e no entorno de 5, 10 ou 20 km.</p>
+<div class="links"><a class="btn" href="https://joanageo.github.io/jgcn-territorios/webgis/">Explorar o atlas ↗</a><a href="https://joanageo.github.io/jgcn-territorios/webgis/#ficha">Ficha territorial ↗</a><a href="https://github.com/Joanageo/jgcn-territorios">Código no GitHub ↗</a></div></div>
+<figure><img src="territorios.svg" alt="Mapa do Brasil por UF. Mato Grosso tem o maior percentual, 76,85%."><figcaption><strong>Uso de língua indígena em casa</strong>
+<div class="faixas"><span style="--tom:#faeacc">≤5%</span><span style="--tom:#ffc47f">>5–15%</span><span style="--tom:#f18b58">>15–30%</span><span style="--tom:#d45546">>30–60%</span><span style="--tom:#992f48">>60%</span></div>
+<small>Pessoas indígenas de 5 anos ou mais · IBGE, Censo 2022</small></figcaption></figure></section>
+<section id="amazonia" class="project">
+<div><div class="kicker">02 / Atlas interativo · Juruena</div>
 <h2>JGCN Amazônia</h2>
 <p>Criei um WebGIS para comparar o desmatamento em trechos de 42 municípios na região do Juruena. O mapa mostra como a leitura muda quando passamos de hectares para a proporção desmatada de cada trecho.</p>
 <div class="links"><a class="btn" href="https://joanageo.github.io/amazonia-geolab/">Explorar o mapa ↗</a><a href="https://github.com/Joanageo/amazonia-geolab">Código e SQL ↗</a></div></div>
@@ -204,7 +229,7 @@ footer{font-size:10pt}footer strong{font-size:16pt}
 <dt>Especializações</dt><dd>Geoprocessamento e Gestão Ambiental</dd></dl></div>
 </section>
 </main>
-<footer id="contato"><div><div class="kicker">Contato · Recife, Pernambuco</div><strong>Joana Nascimento</strong><a class="email" href="mailto:joananascimento.geo@gmail.com">joananascimento.geo@gmail.com</a></div><div class="links"><a href="https://www.linkedin.com/in/joana-geo/">LinkedIn ↗</a><a href="https://github.com/Joanageo">GitHub ↗</a><a class="baixar" href="Joana-Nascimento-Portfolio.pdf" download>Baixar PDF ↓</a><a class="topo" href="#inicio">Voltar ao início ↑</a></div></footer>
+<footer id="contato"><div><div class="kicker">Contato · Recife, Pernambuco</div><strong>Joana Nascimento</strong><a class="email" href="mailto:joananascimento.geo@gmail.com">joananascimento.geo@gmail.com</a></div><div class="links"><a href="https://www.linkedin.com/in/joana-geo/">LinkedIn ↗</a><a href="https://github.com/Joanageo">GitHub ↗</a><a class="baixar" href="Joana-Nascimento-Portfolio.pdf" download>Baixar PDF (PT) ↓</a><a class="topo" href="#inicio">Voltar ao início ↑</a></div></footer>
 <script>
 const anos = document.querySelectorAll('.bars button');
 function mostrar(botao) {
