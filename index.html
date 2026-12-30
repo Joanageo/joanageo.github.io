@@ -123,7 +123,16 @@ header,header nav{flex-wrap:wrap}
 </style>
 <script defer src="traducoes.js"></script>
 <script defer src="idiomas.js"></script>
-</head>
+<style>
+.observa{background:#522237}
+.observa small{color:#ffe0aa}
+.workflow{padding:24px!important;background:#fff7ed;color:#153a40;border-radius:10px}
+.workflow strong{font:26px Georgia}
+.workflow ol{list-style:decimal-leading-zero;padding-left:32px;margin-bottom:0}
+.workflow li{padding:10px 0 10px 5px;border-top:1px solid #dbc9bd}
+.workflow li::marker{font:bold 15px Consolas;color:#8e2a46}
+@media print{#sobre{padding:7px 0;font-size:9pt}#sobre p{margin:4px 0}.obras article{padding:10px}.obras{gap:8px}footer{padding:7px 0;break-inside:avoid}#publicacoes{padding-bottom:8px}#amazonia{break-before:page}.destaque{padding:16px;margin-bottom:14px}.destaque h2{font-size:22pt}.destaque img{height:140px}.destaque figcaption,.destaque .links{font-size:9pt}.workflow{padding:14px!important}.workflow strong{font-size:15pt}.workflow li{padding:6px 0}.hero figure{width:190px}.hero{padding:10px 0}}
+</style></head>
 <body id="inicio">
 <header><a href="#inicio" class="brand"><b>JGCN</b> <em>Portfólio</em></a><nav aria-label="Principal"><a href="#projeto">Projetos</a><a href="#publicacoes">Publicações</a><a href="#sobre">Formação</a><a href="#contato">Contato</a></nav><div class="jg-langs" role="group" aria-label="Idioma"><button type="button" lang="pt" data-lang="pt" aria-label="Português">PT</button><button type="button" lang="en" data-lang="en" aria-label="English">EN</button><button type="button" lang="es" data-lang="es" aria-label="Español">ES</button></div></header>
 <main>
@@ -131,8 +140,8 @@ header,header nav{flex-wrap:wrap}
 <div><div class="kicker">Recife · Pernambuco · Brasil</div>
 <h1>Joana<br><em>Nascimento</em></h1>
 <strong>Geógrafa e desenvolvedora geoespacial</strong>
-<p>Uso dados de satélite, análise espacial e programação para estudar mudanças no território, do desmatamento na Amazônia à exposição a inundações em Pernambuco.</p>
-<div class="links"><a class="btn" href="#projeto">Conhecer o JGCN Territórios ↓</a><a class="baixar" href="Joana-Nascimento-Portfolio.pdf" download>Portfólio em PDF (PT) ↓</a></div></div>
+<p>Sou doutoranda em Geografia na UFPE. Desenvolvo mapas interativos e rotinas de análise de imagens de satélite para acompanhar mudanças na vegetação, no uso da terra e na exposição a inundações.</p>
+<div class="links"><a class="btn" href="#projeto">Ver projetos de monitoramento ↓</a><a class="baixar" href="Joana-Nascimento-Portfolio.pdf" download>Portfólio em PDF (PT) ↓</a></div></div>
 <figure>
 <svg viewBox="0 0 500 460" role="img" aria-label="Ilustração cartográfica abstrata com curvas de nível, um rio sinuoso e um marcador laranja">
 <defs><pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M0 50V0H50" fill="none" stroke="#1a6256" opacity=".24"/></pattern></defs>
@@ -144,14 +153,19 @@ header,header nav{flex-wrap:wrap}
 </svg>
 </figure>
 </section>
-<section id="projeto" class="project destaque">
-<div><div class="kicker">01 / Destaque · Atlas do Brasil</div><h2>JGCN Territórios</h2><p>Criei um atlas para explorar a distribuição de povos indígenas e comunidades quilombolas no Brasil. As fichas de 668 terras indígenas permitem comparar os focos de calor de 2025 dentro dos limites de cada terra e no entorno de 5, 10 ou 20 km.</p>
+<section id="projeto" class="project destaque observa">
+<div><div class="kicker">01 / Sensoriamento remoto · Estudo independente</div><h2>JGCN Observa</h2><p>Como distinguir uma queda no vigor da vegetação de uma possível supressão? Comparei imagens Sentinel-2 de seis agostos, de 2020 a 2025, e cruzei os resultados com PRODES e MapBiomas Fogo.</p><p>Criei um WebGIS que organiza as áreas para revisão e gera fichas em PDF com mapas, séries anuais e critérios de prioridade. O acesso aos dados territoriais é restrito.</p>
+<small>Python · Google Earth Engine · PostGIS · QGIS · Leaflet</small></div>
+<div class="workflow"><strong>Da imagem à ficha territorial</strong><ol><li>Comparar o NDVI no mesmo mês de cada ano</li><li>Identificar quedas recorrentes e medir a área</li><li>Verificar coincidências com fogo e supressão</li><li>Registrar evidências e limites da interpretação</li></ol></div>
+</section>
+<section id="territorios" class="project destaque">
+<div><div class="kicker">02 / Atlas do Brasil</div><h2>JGCN Territórios</h2><p>Criei um atlas para explorar a distribuição de povos indígenas e comunidades quilombolas no Brasil. As fichas de 668 terras indígenas permitem comparar os focos de calor de 2025 dentro dos limites de cada terra e no entorno de 5, 10 ou 20 km.</p>
 <div class="links"><a class="btn" href="https://joanageo.github.io/jgcn-territorios/webgis/">Explorar o atlas ↗</a><a href="https://joanageo.github.io/jgcn-territorios/webgis/#ficha">Ficha territorial ↗</a><a href="https://github.com/Joanageo/jgcn-territorios">Código no GitHub ↗</a></div></div>
 <figure><img src="territorios.svg" alt="Mapa do Brasil por UF. Mato Grosso tem o maior percentual, 76,85%."><figcaption><strong>Uso de língua indígena em casa</strong>
 <div class="faixas"><span style="--tom:#faeacc">≤5%</span><span style="--tom:#ffc47f">>5–15%</span><span style="--tom:#f18b58">>15–30%</span><span style="--tom:#d45546">>30–60%</span><span style="--tom:#992f48">>60%</span></div>
 <small>Pessoas indígenas de 5 anos ou mais · IBGE, Censo 2022</small></figcaption></figure></section>
 <section id="amazonia" class="project">
-<div><div class="kicker">02 / Atlas interativo · Juruena</div>
+<div><div class="kicker">03 / Atlas interativo · Juruena</div>
 <h2>JGCN Amazônia</h2>
 <p>Criei um WebGIS para comparar o desmatamento em trechos de 42 municípios na região do Juruena. O mapa mostra como a leitura muda quando passamos de hectares para a proporção desmatada de cada trecho.</p>
 <div class="links"><a class="btn" href="https://joanageo.github.io/amazonia-geolab/">Explorar o mapa ↗</a><a href="https://github.com/Joanageo/amazonia-geolab">Código e SQL ↗</a></div></div>
@@ -223,7 +237,7 @@ header,header nav{flex-wrap:wrap}
 <div><div class="kicker">Trajetória profissional</div><h2>Da geografia ao desenvolvimento</h2>
 <p>Comecei como técnica de geoprocessamento. Em mais de cinco anos de atuação, passei da produção de mapas temáticos à criação de bancos de dados espaciais e aplicações para monitoramento ambiental.</p>
 <p>Hoje estudo como integrar observação da Terra e inteligência artificial geoespacial à pesquisa em geografia.</p>
-<div class="tags"><span>Python</span><span>GeoPandas</span><span>SQL</span><span>PostGIS</span><span>QGIS</span><span>ArcGIS Pro</span><span>ArcGIS Online</span><span>JavaScript</span><span>Leaflet</span></div>
+<div class="tags"><span>Python</span><span>GeoPandas</span><span>Google Earth Engine</span><span>Rasterio</span><span>PostgreSQL</span><span>SQL</span><span>PostGIS</span><span>QGIS</span><span>ArcGIS Pro</span><span>ArcGIS Online</span><span>JavaScript</span><span>Leaflet</span></div>
 </div>
 <div><div class="kicker">Formação acadêmica</div>
 <dl><dt>Doutorado em Geografia</dt><dd>Em andamento · Universidade Federal de Pernambuco</dd>

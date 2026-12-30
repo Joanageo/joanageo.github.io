@@ -1,5 +1,53 @@
 window.jgcnTextos = {
   "labels": {
+  "Ver projetos de monitoramento ↓": [
+    "Explore monitoring projects ↓",
+    "Ver proyectos de monitoreo ↓"
+  ],
+  "02 / Atlas do Brasil": [
+    "02 / Atlas of Brazil",
+    "02 / Atlas de Brasil"
+  ],
+  "03 / Atlas interativo · Juruena": [
+    "03 / Interactive atlas · Juruena",
+    "03 / Atlas interactivo · Juruena"
+  ],
+  "Sou doutoranda em Geografia na UFPE. Desenvolvo mapas interativos e rotinas de análise de imagens de satélite para acompanhar mudanças na vegetação, no uso da terra e na exposição a inundações.": [
+    "I am a PhD student in Geography at UFPE. I build interactive maps and satellite image analysis workflows to track changes in vegetation, land use and flood exposure.",
+    "Soy doctoranda en Geografía en la UFPE. Desarrollo mapas interactivos y rutinas de análisis de imágenes satelitales para estudiar cambios en la vegetación, el uso del suelo y la exposición a inundaciones."
+  ],
+  "01 / Sensoriamento remoto · Estudo independente": [
+    "01 / Remote sensing · Independent study",
+    "01 / Teledetección · Estudio independiente"
+  ],
+  "Como distinguir uma queda no vigor da vegetação de uma possível supressão? Comparei imagens Sentinel-2 de seis agostos, de 2020 a 2025, e cruzei os resultados com PRODES e MapBiomas Fogo.": [
+    "How can we distinguish a drop in vegetation vigor from possible clearing? I compared Sentinel-2 imagery from six Augusts between 2020 and 2025 and cross-checked the results against PRODES and MapBiomas Fire.",
+    "¿Cómo distinguir una pérdida de vigor vegetal de un posible desmonte? Comparé imágenes Sentinel-2 de agosto de 2020 a 2025 y contrasté los resultados con PRODES y MapBiomas Fuego."
+  ],
+  "Criei um WebGIS que organiza as áreas para revisão e gera fichas em PDF com mapas, séries anuais e critérios de prioridade. O acesso aos dados territoriais é restrito.": [
+    "I built a WebGIS that prioritizes areas for review and generates PDF reports with maps, annual data and ranking criteria. Access to territorial data is restricted.",
+    "Creé un WebGIS que prioriza áreas para revisión y genera fichas en PDF con mapas, series anuales y criterios de prioridad. El acceso a los datos territoriales es restringido."
+  ],
+  "Da imagem à ficha territorial": [
+    "From imagery to field review",
+    "De la imagen a la ficha territorial"
+  ],
+  "Comparar o NDVI no mesmo mês de cada ano": [
+    "Compare NDVI for the same month each year",
+    "Comparar el NDVI del mismo mes de cada año"
+  ],
+  "Identificar quedas recorrentes e medir a área": [
+    "Identify recurring declines and measure their extent",
+    "Identificar descensos recurrentes y medir su extensión"
+  ],
+  "Verificar coincidências com fogo e supressão": [
+    "Check overlap with fire and clearing",
+    "Comprobar coincidencias con fuego y desmonte"
+  ],
+  "Registrar evidências e limites da interpretação": [
+    "Document evidence and interpretation limits",
+    "Registrar evidencias y límites de interpretación"
+  ],
     "JGCN Portfólio | Joana Nascimento": [
       "JGCN Portfolio | Joana Nascimento",
       "JGCN Portafolio | Joana Nascimento"

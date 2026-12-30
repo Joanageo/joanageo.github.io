@@ -9,3 +9,4 @@ O [atlas do Juruena](https://joanageo.github.io/amazonia-geolab/) permite explor
 ## Estrutura
 
 O site usa HTML, CSS e JavaScript e funciona sem instalação. Abra o arquivo index.html para visualizar a página localmente. A versão em PDF é um arquivo separado.
+O destaque JGCN Observa apresenta o fluxo de geomonitoramento sem divulgar o acervo territorial privado. O PDF em português acompanha a versão trilíngue do site.
